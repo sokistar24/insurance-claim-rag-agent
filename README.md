@@ -8,7 +8,7 @@ model.
 
 ## Architecture
 
-![Workflow diagram](workflow_diagram.png)
+![Workflow diagram](Insurance_Claims_RAG_Multi-Agent_System.png)
 
 An orchestrator manages four worker agents. Tools draw on two TF-IDF vector
 stores (the RAG layer) and an access-controlled database.
