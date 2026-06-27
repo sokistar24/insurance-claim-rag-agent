@@ -1,0 +1,11 @@
+# Secrets — never commit your API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated outputs (optional — remove if you want to commit a sample run)
+# results.csv
