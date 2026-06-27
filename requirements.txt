@@ -1,0 +1,4 @@
+smolagents
+smolagents[openai]
+scikit-learn
+python-dotenv

@@ -1,0 +1,56 @@
+claim_id,patient_id,procedure_code,amount,fraud_risk,pattern_matches,top_matching_pattern,rule_indicators,decision,decision_reason
+CLM-493353,1567,93000,470.27,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-658328,1567,85025,239.45,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-907590,1257,11100,412.47,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-333020,1054,99214,462.52,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-930388,1514,36415,436.06,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-970331,1436,43239,86.25,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-444082,1489,71020,353.13,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-197495,1662,99283,264.2,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-793784,1409,11100,437.0,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-164035,1819,11100,414.11,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-386506,1289,93000,93.98,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-164213,1401,93000,120.95,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-887122,1260,81003,127.5,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-242147,1436,81003,93.87,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-621961,1704,36415,172.92,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-904727,1767,43239,197.17,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-452271,1819,43239,376.12,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-809260,1704,11100,415.01,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-695356,1260,93000,166.23,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-151028,1548,93000,323.49,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-795835,1401,36415,66.15,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-576887,1767,43239,470.27,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-550073,1767,71020,223.46,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-369776,1567,81003,204.67,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-600330,1289,43239,138.24,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-170414,1409,85025,415.46,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-838253,1704,81003,216.97,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-484964,1514,99214,467.61,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-350176,1401,43239,55.95,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-409373,1289,93000,464.24,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-370531,1662,11100,353.18,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-163854,1054,85025,119.79,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-568408,1548,85025,326.34,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-459615,1514,36415,475.09,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-382554,1847,36415,76.65,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-378776,1489,81003,451.43,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-363905,1260,99283,231.19,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-960991,1662,99214,257.07,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-785876,1909,81003,68.03,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-516696,1644,36415,360.96,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-440719,1260,93000,83.06,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-929888,1662,11100,199.68,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-474229,1260,43239,477.3,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-280914,1704,85025,85.17,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-895989,1409,11100,155.96,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-774968,1257,99283,441.86,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-500083,1704,99214,85.67,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-729715,1662,85025,219.24,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-611221,1257,81003,135.69,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-212917,1847,99214,150.87,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-556755,1815,81003,131.68,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-749851,1815,81003,131.68,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-461118,1815,81003,131.68,medium,5,Procedure Upcoding,0,approved,Meets coverage criteria and within limits.
+CLM-853441,1704,43239,1094.95,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
+CLM-170031,1704,43239,1094.95,critical,5,Procedure Upcoding,1,denied,Denied pending fraud investigation (critical fraud risk).
